@@ -187,7 +187,7 @@ This project is licensed under the MIT License.
 
 ## Author
 
-**Anand Muliya** — [GitHub](https://github.com/AnandMuliya)
+**Oham Bhamani** — [GitHub]((https://github.com/ohamprajapati187206-sketch))
 
 ---
 
